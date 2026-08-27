@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Intellica-World/Intellica-World** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://intellica.world/intca-logo-512.png" width="120" alt="Intellica" />
 
-Here are some ideas to get you started:
+# Intellica
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Your personal intelligence.**
+
+**Highly Secure · Privately Held**
+
+*Currently in pre-release / pre-public phase — launching at [intellica.world](https://intellica.world)*
+
+Intellica is an AI assistant platform — it listens, searches the web, and gets things done.
+
+[Website](https://intellica.world) · [X / Twitter](https://x.com/intellica_os) · [Instagram](https://instagram.com/intellica_ai)
+
+---
+
+### INTCA Token
+
+The official utility token of the Intellica platform.
+
+📄 **Contract:** `0x40f27D221aA93260DB1cE79F3ad4517707C9bd74` (Ethereum)  
+💧 **Liquidity:** live Uniswap v4 pool  
+�� [Live price](https://intellica.world/api/intca/price) · 🪙 [Token list](https://intellica.world/api/tokenlist)
+
+</div>
